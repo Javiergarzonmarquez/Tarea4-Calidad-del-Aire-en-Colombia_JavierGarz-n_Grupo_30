@@ -398,30 +398,37 @@ with tab_hal:
         st.markdown(
             """
 #### ¿Qué analicé?
-Revisé los registros anuales de calidad del aire en Colombia publicados por el IDEAM entre 2011 y 2025.
-Tras eliminar filas duplicadas, el análisis abarcó 16.727 mediciones tomadas por estaciones fijas e indicativas
-en distintos departamentos del país, con especial foco en el material particulado PM10, por ser el indicador
-con mayor volumen de información disponible (3.277 registros).
+Revisé los reportes anuales de calidad del aire en Colombia publicados por el IDEAM entre 2011 y 2025.
+Después de retirar registros repetidos, el análisis reunió más de 16.700 mediciones tomadas por estaciones
+ambientales fijas e indicativas en distintos departamentos del país. El enfoque principal estuvo puesto en
+las partículas respirables conocidas como **PM10** (polvo fino presente en el aire), porque es el indicador
+con mayor cantidad de información histórica disponible.
 
 #### ¿Qué encontré?
-- **Descenso sostenido del PM10:** entre 2011 y 2016 el promedio anual se mantuvo estable alrededor de 43 µg/m³,
-  pero a partir de 2017 mostró una reducción progresiva hasta llegar a 26,65 µg/m³ en 2025.
-- **Presencia de episodios elevados:** aunque la mayoría de las mediciones de PM10 se concentran entre 20 y 50 µg/m³,
-  cerca del 3 % de los registros corresponden a valores inusualmente altos (algunos por encima de 160 µg/m³).
-- **Diferencias entre autoridades ambientales:** las estaciones de la SDA registran en promedio niveles de PM10
-  superiores a los de la CAR (39,43 frente a 34,73 µg/m³), una brecha demasiado amplia para explicarse por el azar.
-- **Predominio de estaciones fijas:** 9 de cada 10 registros provienen de estaciones fijas, lo que concentra
-  la información principalmente en grandes centros urbanos como Bogotá, Medellín y Cali.
+- **Menos contaminación por PM10 en los últimos años:** entre 2011 y 2016 los niveles anuales se mantuvieron
+  estables alrededor de 43 microgramos por metro cúbico, pero a partir de 2017 empezaron a bajar de forma
+  constante hasta llegar a 26,7 en 2025.
+- **Episodios locales muy elevados:** aunque la mayoría de las mediciones se ubican en rangos moderados
+  (entre 20 y 50), cerca de 3 de cada 100 registros muestran concentraciones inusualmente altas, con casos
+  que superan los 160.
+- **Diferencias claras entre territorios:** las estaciones de la Secretaría Distrital de Ambiente (SDA, en Bogotá)
+  registran niveles promedio de PM10 más altos que las de la CAR (39,4 frente a 34,7), una brecha demasiado
+  amplia para explicarse por simple casualidad.
+- **Cobertura concentrada en ciudades:** 9 de cada 10 mediciones provienen de estaciones fijas, agrupadas
+  principalmente en grandes centros urbanos como Bogotá, Medellín y Cali.
 
 #### ¿Qué significa?
-La calidad del aire medida por PM10 muestra una mejora general en los últimos años, pero los promedios nacionales
-ocultan picos locales de contaminación y diferencias importantes entre territorios. Además, los resultados reflejan
-las zonas donde existe monitoreo activo y no necesariamente la situación de todo el país.
+A nivel general, el aire medido por PM10 ha mejorado durante la última década. Sin embargo, mirar solo el
+promedio nacional puede ocultar alertas locales graves y diferencias importantes entre regiones. Además,
+tener más registros en ciertas ciudades refleja dónde hay más equipos midiendo, no necesariamente que otras
+zonas estén libres de contaminación.
 
 #### ¿Qué se recomendaría?
-Mantener el seguimiento diferenciado por contaminante y autoridad ambiental, revisar de forma prioritaria las
-estaciones que registran picos extremos de PM10 y ampliar la cobertura de monitoreo en regiones con pocos registros
-para contar con un panorama nacional más equilibrado.
+1. **Revisar de forma prioritaria las estaciones con picos extremos** para identificar qué situaciones locales
+   acompañan esos episodios y activar alertas tempranas.
+2. **Evaluar las decisiones por territorio y por contaminante**, en lugar de depender de un único promedio nacional.
+3. **Ampliar la red de monitoreo en departamentos con pocos registros**, de modo que las políticas públicas
+   cuenten con información más equilibrada en todo el país.
 """
         )
 
