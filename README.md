@@ -123,8 +123,6 @@ cd Tarea4-Calidad-del-Aire-en-Colombia_JavierGarz-n_Grupo_30
 └── README.md                                                      # Documentación del proyecto
 ```
 
-## Autor
-
 * **Estudiante:** Javier Eduardo Garzón Márquez
 * **Curso:** Programación para el análisis de datos (203008069) · Grupo 30
 * **Universidad:** Universidad Nacional Abierta y a Distancia (UNAD)
