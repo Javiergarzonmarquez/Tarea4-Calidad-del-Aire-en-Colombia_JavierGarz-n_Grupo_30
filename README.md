@@ -62,7 +62,8 @@ Sigue estos pasos para clonar el repositorio y ejecutar el dashboard en tu compu
 7. En Windows (PowerShell o CMD):
      ```bash
    venv\Scripts\activate
-8. En caso de windows bloqueé el paso 7 ejecutar estos dos comoandos uno tras del otro en la terminal (Este permiso solo dura mientras esa terminal esté abierta)
+8. En caso de windows no puede cargar el archivo porque la ejecución de scripts esta deshabilitada debemos ejecutar estos dos comoandos uno tras del otro en la terminal 
+(Este permiso solo dura mientras esa terminal esté abierta)
     ```bash
     Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process
     venv\Scripts\activate
