@@ -39,7 +39,7 @@ ETIQUETAS = {
     "Nombre del Municipio": "Municipio",
     "Estación": "Estación de monitoreo",
     "Tipo de Estación": "Tipo de estación",
-    "Variable": "Variable / Contaminante",
+    "Variable": "Contaminante",
     "Unidades": "Unidades",
     "Promedio": "Concentración promedio",
     "Mediana": "Mediana",
@@ -50,6 +50,7 @@ ETIQUETAS = {
     "Días de excedencias": "Días de excedencia",
 }
 
+# Palabras clave y unidades propias de variables meteorológicas (se excluyen de los KPIs)
 PALABRAS_METEOROLOGICAS = (
     "temperatura",
     "humedad",
@@ -88,6 +89,9 @@ MAPA_UNIDADES = {
     "ug/m3": "µg/m³",
     "µg/m3": "µg/m³",
     "mgm3": "mg/m³",
+    "mg/m3": "mg/m³",
+}
+
 
 def es_variable_meteorologica(nombre_var: str, unidad: str) -> bool:
     """Identifica variables meteorológicas por nombre o unidad para excluirlas de contaminantes."""
@@ -98,6 +102,7 @@ def es_variable_meteorologica(nombre_var: str, unidad: str) -> bool:
     if unidad_low in UNIDADES_METEOROLOGICAS:
         return True
     return False
+
 
 def formatear_unidad(serie_unidades: pd.Series) -> str:
     """Devuelve la unidad predominante en formato legible."""
@@ -126,7 +131,8 @@ def dar_formato(ax, titulo, eje_x, eje_y):
     ax.set_ylabel(eje_y)
     ax.spines[["top", "right"]].set_visible(False)
     ax.grid(axis="y", alpha=0.3)
-    
+
+
 @st.cache_data
 def cargar_datos() -> pd.DataFrame:
     """Lee el CSV, elimina duplicados y convierte columnas numéricas igual que en la Tarea 3."""
@@ -144,7 +150,7 @@ def cargar_datos() -> pd.DataFrame:
         "Mínimo",
         "Días de excedencias",
     ]
-for col in columnas_numericas:
+    for col in columnas_numericas:
         if col in datos.columns:
             serie = datos[col].astype("string").str.replace(",", "", regex=False).str.strip()
             datos[col] = pd.to_numeric(serie, errors="coerce")
@@ -162,6 +168,7 @@ for col in columnas_numericas:
     )
     return datos
 
+
 df = cargar_datos()
 
 # Separar contaminantes del aire de variables meteorológicas
@@ -175,7 +182,7 @@ if not contaminantes_disponibles:
 df_contaminantes = df[df["Variable"].isin(contaminantes_disponibles)].copy()
 
 # ---------------------------------------------------------------------------
-# 1. Sidebar con filtros interactivos
+# 1. Sidebar con filtros interactivos (un contaminante a la vez, PM10 por defecto)
 # ---------------------------------------------------------------------------
 with st.sidebar:
     st.header("Filtros")
@@ -256,8 +263,9 @@ st.caption(
     f"Estación: {tipo_estacion} · "
     f"Años: {rango_anio[0]} a {rango_anio[1]}"
 )
+
 # ---------------------------------------------------------------------------
-# 3a. Métricas clave (siempre visibles arriba)
+# 3a. Métricas clave (siempre con un único contaminante y su unidad)
 # ---------------------------------------------------------------------------
 c1, c2, c3, c4 = st.columns(4)
 c1.metric(f"Registros de {variable_sel}", miles(len(dff)))
@@ -294,7 +302,7 @@ tab_vis, tab_hal, tab_val, tab_exp = st.tabs(
 )
 
 # ---------------------------------------------------------------------------
-# 4. Visualizaciones (gráficos de la Tarea 3 Parte 3, actualizados con dff)
+# 4. Visualizaciones (Gráficos esenciales al frente + bloque de apoyo)
 # ---------------------------------------------------------------------------
 with tab_vis:
     st.subheader(f"Gráficos esenciales · {variable_sel} ({unidad_sel})")
