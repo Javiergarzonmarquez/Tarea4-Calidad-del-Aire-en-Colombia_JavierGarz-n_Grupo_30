@@ -126,4 +126,4 @@ cd Tarea4-Calidad-del-Aire-en-Colombia_JavierGarz-n_Grupo_30
 * **Estudiante:** Javier Eduardo Garzón Márquez
 * **Curso:** Programación para el análisis de datos (203008069) · Grupo 30
 * **Universidad:** Universidad Nacional Abierta y a Distancia (UNAD)
-* **Fecha:** Diciembre de 2026
+* **Fecha:** 6 de Diciembre de 2026
