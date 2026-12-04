@@ -43,12 +43,32 @@ Sigue estos pasos para clonar el repositorio y ejecutar el dashboard en tu compu
 * **Python 3.9 o superior** instalado en el equipo.
 * **Git** instalado (o la opción de descargar el proyecto en formato `.zip` desde GitHub).
 
-### Paso a paso
+#### Opción A: Descargar como archivo `.zip` (recomendada si no usas Git)
 
+1. En la página principal de este repositorio en GitHub, haz clic en el botón verde **`<> Code`**.
+2. Selecciona **`Download ZIP`** para descargar el proyecto comprimido.
+3. Ubica el archivo `.zip` descargado en tu computador, haz clic derecho sobre él y elige **`Extraer todo...`** (o descomprímelo con tu programa habitual).
+4. Abre la carpeta descomprimida y verifica que contenga estos tres archivos:
+   * `app.py`
+   * `requirements.txt`
+   * `Calidad_del_Aire_en_Colombia_(Promedio_Anual)_20261020.csv`
+5. Abre una terminal dentro de esa carpeta:
+   * **En Windows:** haz clic en la barra de direcciones del Explorador de archivos, escribe `cmd` y presiona **Enter**.
+   * **En macOS / Linux:** haz clic derecho dentro de la carpeta y selecciona **Abrir en terminal**.
+   * **En Visual Studio Code:** abre la carpeta con **Archivo > Abrir carpeta...** y luego ve a **Terminal > Nueva terminal**.
+6. Crear y activar un entorno virtual (opcional, recomendado):
+     ```bash
+   python -m venv venv
+
+     
+Instalar las dependencias del proyecto:
+
+#### Opción B: Clonar con Git
 1. **Clonar el repositorio y entrar a la carpeta del proyecto:**
+   
    ```bash
    git clone [https://github.com/TU-USUARIO/TU-REPOSITORIO.git] (https://github.com/Javiergarzonmarquez/Tarea4-Calidad-del-Aire-en-Colombia_JavierGarz-n_Grupo_30.git)
-   cd TU-REPOSITORIO
+   cd Tarea4-Calidad-del-Aire-en-Colombia_JavierGarz-n_Grupo_30
 
 ## Estructura del repositorio
 
