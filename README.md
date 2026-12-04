@@ -34,6 +34,22 @@ Accede a la aplicación interactiva en Streamlit Community Cloud:
 * **Presencia de episodios locales extremos:** se identificaron 97 posibles valores atípicos en PM10 (aproximadamente el 3 % de los 3.277 registros), con concentraciones que superan los 160 µg/m³ frente a un límite superior IQR de 70,6 µg/m³.
 * **Monitoreo concentrado en estaciones fijas urbanas:** el 90,2 % de los registros (15.083) proviene de estaciones de tipo fija, agrupadas principalmente en grandes ciudades como Bogotá, Medellín y Cali.
 
+## Instalación y ejecución local
+
+Sigue estos pasos para clonar el repositorio y ejecutar el dashboard en tu computador.
+
+### Requisitos previos
+
+* **Python 3.9 o superior** instalado en el equipo.
+* **Git** instalado (o la opción de descargar el proyecto en formato `.zip` desde GitHub).
+
+### Paso a paso
+
+1. **Clonar el repositorio y entrar a la carpeta del proyecto:**
+   ```bash
+   git clone [https://github.com/TU-USUARIO/TU-REPOSITORIO.git] (https://github.com/Javiergarzonmarquez/Tarea4-Calidad-del-Aire-en-Colombia_JavierGarz-n_Grupo_30.git)
+   cd TU-REPOSITORIO
+
 ## Estructura del repositorio
 
 ```text
