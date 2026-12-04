@@ -17,7 +17,8 @@ Accede a la aplicación interactiva en Streamlit Community Cloud:
 
 ## Captura de pantalla del dashboard
 
-![Captura del dashboard de Calidad del Aire en Colombia](captura_dashboard 1.png)
+![Captura del dashboard de Calidad del Aire en Colombia](Captura Dashboard 1.png)
+
 ![Captura del dashboard de Calidad del Aire en Colombia](captura_dashboard 2.png)
 ![Captura del dashboard de Calidad del Aire en Colombia](captura_dashboard 3.png)
 ![Captura del dashboard de Calidad del Aire en Colombia](captura_dashboard 4.png)
