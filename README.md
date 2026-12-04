@@ -17,7 +17,11 @@ Accede a la aplicación interactiva en Streamlit Community Cloud:
 
 ## Captura de pantalla del dashboard
 
-![Captura del dashboard de Calidad del Aire en Colombia](captura_dashboard.png)
+![Captura del dashboard de Calidad del Aire en Colombia](captura_dashboard 1.png)
+![Captura del dashboard de Calidad del Aire en Colombia](captura_dashboard 2.png)
+![Captura del dashboard de Calidad del Aire en Colombia](captura_dashboard 3.png)
+![Captura del dashboard de Calidad del Aire en Colombia](captura_dashboard 4.png)
+![Captura del dashboard de Calidad del Aire en Colombia](captura_dashboard 5.png)
 
 ## Hallazgos principales del EDA
 
