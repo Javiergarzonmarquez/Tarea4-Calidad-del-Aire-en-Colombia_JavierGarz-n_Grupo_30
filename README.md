@@ -62,17 +62,19 @@ Sigue estos pasos para clonar el repositorio y ejecutar el dashboard en tu compu
 7. En Windows (PowerShell o CMD):
      ```bash
    venv\Scripts\activate
-8. Instalar las dependencias del proyecto:     
+8. En caso de windows bloqueé el paso 7 ejecutar estos dos comoandos uno tras del otro en la terminal (Este permiso solo dura mientras esa terminal esté abierta)
+    ```bash
+    Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process
+    venv\Scripts\activate
+9. Instalar las dependencias del proyecto:     
      ```bash
    python -m pip install -r requirements.txt
-9. Ejecutar el dashboard con Streamlit:
+10. Ejecutar el dashboard con Streamlit:
       ```bash
-   python -m streamlit run app.py
-10. Abrir en el navegador:
+    python -m streamlit run app.py
+11. Abrir en el navegador:
     ```bash
     http://localhost:8501
-
-Instalar las dependencias del proyecto:
 
 #### Opción B: Clonar con Git
 1. **Clonar el repositorio y entrar a la carpeta del proyecto:**
