@@ -15,14 +15,13 @@ El dashboard está organizado para facilitar tanto la lectura ejecutiva (con gr�
 Accede a la aplicación interactiva en Streamlit Community Cloud:  
 👉 **https://tarea4-calidad-del-aire-en-colombiajaviergarz-ngrupo30-asct4f6.streamlit.app**
 
-## Captura de pantalla del dashboard
+## Capturas de pantalla del dashboard
 
-![Captura del dashboard de Calidad del Aire en Colombia](Captura Dashboard 1.png)
-
-![Captura del dashboard de Calidad del Aire en Colombia](captura_dashboard 2.png)
-![Captura del dashboard de Calidad del Aire en Colombia](captura_dashboard 3.png)
-![Captura del dashboard de Calidad del Aire en Colombia](captura_dashboard 4.png)
-![Captura del dashboard de Calidad del Aire en Colombia](captura_dashboard 5.png)
+![Captura del dashboard de Calidad del Aire en Colombia](Captura_Dashboard1.png)
+![Captura del dashboard de Calidad del Aire en Colombia](captura_dashboard2.png)
+![Captura del dashboard de Calidad del Aire en Colombia](captura_dashboard3.png)
+![Captura del dashboard de Calidad del Aire en Colombia](captura_dashboard4.png)
+![Captura del dashboard de Calidad del Aire en Colombia](captura_dashboard5.png)
 
 ## Hallazgos principales del EDA
 
