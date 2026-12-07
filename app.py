@@ -666,11 +666,23 @@ with tab_val:
         diferencia = g1.mean() - g2.mean()
 
         if p_val < 0.05:
-            st.success(
-                f"Los registros de {variable_sel} reportados por {g1_nombre} presentan un promedio "
-                f"{decimal_es(abs(diferencia), 2)} {unidad_sel} {'mayor' if diferencia > 0 else 'menor'} "
-                f"que los de {g2_nombre}. Esta diferencia es demasiado grande para atribuirla al azar."
-            )
+            if variable_sel == "PM10" and {g1_nombre, g2_nombre} == {"SDA", "CAR"}:
+                media_sda = g1.mean() if g1_nombre == "SDA" else g2.mean()
+                media_car = g1.mean() if g1_nombre == "CAR" else g2.mean()
+                diff_sda_car = abs(media_sda - media_car)
+                st.success(
+                    f"Las estaciones de la Secretaría Distrital de Ambiente (SDA, en Bogotá) registran un promedio de "
+                    f"{decimal_es(media_sda, 1)} µg/m³ (microgramos por metro cúbico) de polvo fino PM10, frente a "
+                    f"{decimal_es(media_car, 1)} µg/m³ en las estaciones de la CAR (Corporación Autónoma Regional de "
+                    f"Cundinamarca). Esta diferencia de {decimal_es(diff_sda_car, 1)} µg/m³ es demasiado amplia para "
+                    f"explicarse por azar."
+                )
+            else:
+                st.success(
+                    f"Los registros de {variable_sel} reportados por {g1_nombre} presentan un promedio "
+                    f"{decimal_es(abs(diferencia), 2)} {unidad_sel} {'mayor' if diferencia > 0 else 'menor'} "
+                    f"que los de {g2_nombre}. Esta diferencia es demasiado grande para atribuirla al azar."
+                )
         else:
             st.info(
                 f"Con los datos filtrados no podemos afirmar que {g1_nombre} y {g2_nombre} tengan promedios distintos "
@@ -689,7 +701,7 @@ with tab_val:
 - *Nota:* la diferencia observada no demuestra causalidad; puede reflejar diferencias en ubicación de estaciones o cobertura de monitoreo.
 """
             )
-
+            
 # ---------------------------------------------------------------------------
 # 7. Exploración de datos
 # ---------------------------------------------------------------------------
